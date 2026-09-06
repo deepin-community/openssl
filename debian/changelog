@@ -25,6 +25,11 @@ openssl (3.2.4-0deepin18) unstable; urgency=medium
     retransmission may induce use-after-free in record layer   Upstream:
     https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b
     206d95385bd42f
+  * fix(cve): CVE-2026-54874 (unknown) - Avoid full read buffer
+    allocation when buffering DTLS next-epoch records   Upstream:
+    https://github.com/openssl/openssl/commit/809b52282a3ea6d56fc2e1c427
+    f2d9bd83b06eaa,https://github.com/openssl/openssl/commit/1ca5a124b48
+    f1ffe6980ad33724b452fbd62da1e
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
