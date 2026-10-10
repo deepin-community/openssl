@@ -38,6 +38,10 @@ openssl (3.2.4-0deepin18) unstable; urgency=medium
     retransmitting a message   Upstream:
     https://github.com/openssl/openssl/commit/2c57351ccdedbb1e3bdd0506c2
     de152fa9d5b0da.patch
+  * fix(cve): CVE-2026-54875 (unknown) - Make the ecp_sm2p256 scalar
+    multiplication constant time   Upstream:
+    https://github.com/openssl/openssl/commit/ddb9e22bc3b46d65fba9d2ec58
+    e444c9f7d4749e
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
