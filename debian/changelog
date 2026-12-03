@@ -25,6 +25,10 @@ openssl (3.2.4-0deepin17) unstable; urgency=medium
     payload   Upstream:
     https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada2522
     4ba04261310c41
+  * fix(cve): CVE-2026-88823 (unknown) - AES-GCM-SIV: no-op on zero-
+    length update and clear stale AAD on reuse   Upstream:
+    https://github.com/openssl/openssl/commit/ce58c02c5ba30efc0d020bb79a
+    38d8a0b679cbea
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
