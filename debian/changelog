@@ -8,6 +8,31 @@ openssl (3.2.4-0deepin17) unstable; urgency=medium
     CRLDP names   Upstream:
     https://github.com/openssl/openssl/commit/c72ae182cac17a82e4246c6ecd
     4e9c4ec3586ec9
+  * fix(cve): CVE-2026-107496 (unknown) - crypto/ec/ec_key.c: Reject
+    invalid group order during key generation   Upstream:
+    https://github.com/openssl/openssl/commit/a957a4bfc0b9691b20c9036b6e
+    cc110f89f8d15c
+  * fix(cve): CVE-2026-84786 (unknown) - Avoid unlikely DANE "2 1 0"
+    check NPE.   Upstream:
+    https://github.com/openssl/openssl/commit/65a25c1d968245489bb7857fcb
+    d7efc64d1b2144
+  * fix(cve): CVE-2026-107493 (unknown) - Fix
+    PEM_X509_INFO_read_bio_ex() failure with a caller-supplied stack
+    Upstream:
+    https://github.com/openssl/openssl/commit/7174737196dfc563c14719f51f
+    7187dfda90dbe3
+  * fix(cve): CVE-2026-120666 (unknown) - AES-SIV: reject AAD after the
+    payload   Upstream:
+    https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada2522
+    4ba04261310c41
+  * fix(cve): CVE-2026-88823 (unknown) - AES-GCM-SIV: no-op on zero-
+    length update and clear stale AAD on reuse   Upstream:
+    https://github.com/openssl/openssl/commit/ce58c02c5ba30efc0d020bb79a
+    38d8a0b679cbea
+  * fix(cve): CVE-2026-95691 (unknown) - QUIC: covering CRYPTO frame
+    retransmission may induce use-after-free in record layer   Upstream:
+    https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b
+    206d95385bd42f
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
