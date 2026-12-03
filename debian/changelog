@@ -8,6 +8,10 @@ openssl (3.2.4-0deepin17) unstable; urgency=medium
     CRLDP names   Upstream:
     https://github.com/openssl/openssl/commit/c72ae182cac17a82e4246c6ecd
     4e9c4ec3586ec9
+  * fix(cve): CVE-2026-107496 (unknown) - crypto/ec/ec_key.c: Reject
+    invalid group order during key generation   Upstream:
+    https://github.com/openssl/openssl/commit/a957a4bfc0b9691b20c9036b6e
+    cc110f89f8d15c
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
