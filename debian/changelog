@@ -21,6 +21,10 @@ openssl (3.2.4-0deepin16) unstable; urgency=medium
     reassembly for QUIC.   Upstream:
     https://github.com/openssl/openssl/commit/dbc3ceb4ca582a304eda542f12
     d4338ed421d3c7.patch
+  * fix(cve): CVE-2026-88822 (unknown) - crypto/bio/bss_dgram.c:
+    initialise variable in BIO_CTRL_DGRAM_DETECT_PEER_ADDR   Upstream:
+    https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8c
+    bdb986098982f3
 
  -- deepin-ci-robot <packages@deepin.org>  Mon, 07 Sep 2026 05:25:22 +0800
 
