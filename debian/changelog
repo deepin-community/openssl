@@ -12,6 +12,10 @@ openssl (3.2.4-0deepin17) unstable; urgency=medium
     invalid group order during key generation   Upstream:
     https://github.com/openssl/openssl/commit/a957a4bfc0b9691b20c9036b6e
     cc110f89f8d15c
+  * fix(cve): CVE-2026-84786 (unknown) - Avoid unlikely DANE "2 1 0"
+    check NPE.   Upstream:
+    https://github.com/openssl/openssl/commit/65a25c1d968245489bb7857fcb
+    d7efc64d1b2144
 
  -- deepin-ci-robot <packages@deepin.org>  Sat, 10 Oct 2026 16:22:03 +0800
 
