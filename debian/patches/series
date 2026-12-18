@@ -70,4 +70,6 @@ CVE-2026-54874.patch
 CVE-2026-63072.patch
 CVE-2026-84782.patch
 CVE-2026-54875.patch
+Add-ossl-rbtree-implementation.patch
+Add-ossl-list-iterator-and-join-API.patch
 CVE-2026-95691.patch
